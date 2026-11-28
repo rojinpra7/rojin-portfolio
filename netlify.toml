@@ -2,3 +2,8 @@
 [build]
   command = ""
   publish = "."
+
+# The Netlify UI still has the Next.js plugin installed from the old site.
+# This tells that plugin to skip itself (remove it in Site configuration -> Plugins to drop this).
+[build.environment]
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
