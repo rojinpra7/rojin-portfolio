@@ -1,10 +1,11 @@
-# rojin-portfolio
+# Rojin Prajapati — Portfolio
 
-This personal portfolio site is forked from tbakerx/react-resume-template. Modification has been done from the template to create my own portfolio site.
+Static site (plain HTML/CSS/JS), no build step.
 
-To run the project:
+- **Edit content:** `data.js` (experience, projects, skills, education, links)
+- **Styles:** `styles.css` · **Behavior:** `script.js`
+- **Resume PDF:** `assets/Rojin_Prajapati_Resume.pdf` (replace to update)
 
-1. Go to the project folder from the terminal
-2. Install dependencies: yarn install
-3. To run the project: yarn dev
-4. Go to the browser: (http://localhost:3000)
+Run locally: `python3 -m http.server 5173` → http://localhost:5173
+
+Deploy on Netlify: publish directory = repo root, no build command.
